@@ -16,17 +16,17 @@
 
 <p>
   <strong>Interfaces</strong><br>
-  <img src="./assets/skills/html5.svg" width="40" height="40" alt="">&nbsp;HTML&emsp; <img src="./assets/skills/css3.svg" width="40" height="40" alt="">&nbsp;CSS&emsp; <img src="./assets/skills/javascript.svg" width="40" height="40" alt="">&nbsp;JavaScript&emsp; <img src="./assets/skills/nextjs.svg" width="40" height="40" alt="">&nbsp;Next.js
+  <img src="./assets/skills/html5.svg" width="40" height="40" align="middle" alt="HTML icon">&nbsp;HTML&emsp; <img src="./assets/skills/css3.svg" width="40" height="40" align="middle" alt="CSS icon">&nbsp;CSS&emsp; <img src="./assets/skills/javascript.svg" width="40" height="40" align="middle" alt="JavaScript icon">&nbsp;JavaScript&emsp; <img src="./assets/skills/nextjs.svg" width="40" height="40" align="middle" alt="Next.js icon">&nbsp;Next.js
 </p>
 
 <p>
   <strong>Applications</strong><br>
-  <img src="./assets/skills/php.svg" width="40" height="40" alt="">&nbsp;PHP&emsp; <img src="./assets/skills/mysql.svg" width="40" height="40" alt="">&nbsp;MySQL&emsp; <img src="./assets/skills/python.svg" width="40" height="40" alt="">&nbsp;Python&emsp; <img src="./assets/skills/flask.svg" width="40" height="40" alt="">&nbsp;Flask
+  <img src="./assets/skills/php.svg" width="40" height="40" align="middle" alt="PHP icon">&nbsp;PHP&emsp; <img src="./assets/skills/mysql.svg" width="40" height="40" align="middle" alt="MySQL icon">&nbsp;MySQL&emsp; <img src="./assets/skills/python.svg" width="40" height="40" align="middle" alt="Python icon">&nbsp;Python&emsp; <img src="./assets/skills/flask.svg" width="40" height="40" align="middle" alt="Flask icon">&nbsp;Flask
 </p>
 
 <p>
   <strong>Networks</strong><br>
-  <img src="./assets/skills/netmiko.svg" width="40" height="40" alt="">&nbsp;Netmiko&emsp; <img src="./assets/skills/ssh.svg" width="40" height="40" alt="">&nbsp;SSH
+  <img src="./assets/skills/netmiko.svg" width="40" height="40" align="middle" alt="Netmiko icon">&nbsp;Netmiko&emsp; <img src="./assets/skills/ssh.svg" width="40" height="40" align="middle" alt="SSH icon">&nbsp;SSH
 </p>
 
 ## Connect
