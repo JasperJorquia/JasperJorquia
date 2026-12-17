@@ -1,0 +1,1 @@
+Gmail's multicolor mark is sourced from [SuperTinyIcons](https://github.com/edent/SuperTinyIcons/blob/master/images/svg/gmail.svg), adapted to fit the Builder Cube tile. See `LICENSE-SUPERTINYICONS.txt`. Gmail is a Google trademark; its mark remains the property of Google.
