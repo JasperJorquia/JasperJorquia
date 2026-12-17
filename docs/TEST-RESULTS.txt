@@ -1,0 +1,16 @@
+PASS: 7 local image references; all SVG sources parse; alt text present; no script or styles in README.
+PASS: light image 960×360; GIF 24 frames, 2.93s including final hold, non-looping; final frame matches still within mean channel difference 0.04.
+PASS: dark image 960×360; GIF 24 frames, 2.93s including final hold, non-looping; final frame matches still within mean channel difference 0.05.
+PASS: logo and both project illustrations decode.
+PASS: four project destinations match previously audited public repositories; profile and repository-list links present.
+PASS: foreground #18181B on #FAF9F6 contrast 16.83:1.
+PASS: foreground #1D4ED8 on #FAF9F6 contrast 6.37:1.
+PASS: foreground #F0F3F7 on #141C2B contrast 15.33:1.
+PASS: foreground #9EB9FF on #141C2B contrast 8.81:1.
+PASS: foreground #0969DA on #FFFFFF contrast 5.19:1.
+PASS: foreground #58A6FF on #0D1117 contrast 7.49:1.
+NOT TESTED: live GitHub sanitization, visual rendering and actual device behavior; the preview is an approximation.
+
+PASS: standalone preview compiled from actual README markup; embedded assets decoded.
+PASS: preview controls exercised with a mocked DOM, including reduced-motion fallback.
+PASS: manually inspected both static hero images, representative animation frames, logo and project illustrations.

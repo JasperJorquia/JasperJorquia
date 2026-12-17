@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="name">
+  <title id="name">Builder Cube logo</title>
+  <path d="M60 11 105 37 60 63 15 37Z" fill="#6791F5"/>
+  <path d="M15 37 60 63V111L15 85Z" fill="#1D4ED8"/>
+  <path d="M60 63 105 37V85L60 111Z" fill="#163795"/>
+  <path d="m60 11 22.5 13-22.5 13-22.5-13Z" fill="#FACC15"/>
+  <path d="m37.5 24 45 26m0-26-45 26M37.5 50v48M82.5 50v48M15 61l45 26 45-26" fill="none" stroke="#fff" stroke-width="1.8" stroke-opacity=".5"/>
+</svg>

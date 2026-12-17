@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="208" viewBox="0 0 160 104" role="img" aria-label="Network topology schematic with a controller linked to three devices"><rect width="160" height="104" fill="#EFF3FE"/>
+              <path d="M80 40v16H35v16 M80 56v16 M80 56h45v16" fill="none" stroke="#1D4ED8" stroke-width="1.8" stroke-linejoin="round"/>
+              <rect x="48" y="16" width="64" height="28" rx="3" fill="#1D4ED8"/><path d="m58 26 5 4-5 4m9 0h12" fill="none" stroke="#FAF9F6" stroke-width="1.7" stroke-linecap="round"/>
+              <circle cx="102" cy="30" r="3" fill="#FACC15"/>
+              <g fill="#FAF9F6" stroke="#1D4ED8" stroke-width="1.5"><rect x="19" y="72" width="32" height="17" rx="2"/><rect x="64" y="72" width="32" height="17" rx="2"/><rect x="109" y="72" width="32" height="17" rx="2"/></g>
+              <g fill="#1D4ED8"><circle cx="25" cy="80.5" r="2"/><circle cx="70" cy="80.5" r="2"/><circle cx="115" cy="80.5" r="2"/></g>
+              <path d="M33 80.5h11 M78 80.5h11 M123 80.5h11" stroke="#1D4ED8" stroke-width="1.5"/>
+            </svg>

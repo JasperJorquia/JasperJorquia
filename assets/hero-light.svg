@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+<title id="title">Jasper Jorquia — Builder Cube</title>
+<desc id="desc">Cobalt and cream editorial banner with a modular cube made of three blue building-block layers and one yellow top piece.</desc>
+<rect width="960" height="360" fill="#FAF9F6"/>
+<rect width="960" height="7" fill="#1D4ED8"/>
+<g font-family="Poppins, sans-serif" font-weight="700" fill="#18181B">
+  <text x="55" y="151" font-size="102" letter-spacing="-5">Jasper</text>
+  <text x="55" y="254" font-size="102" letter-spacing="-5">Jorquia<tspan fill="#1D4ED8">.</tspan></text>
+</g>
+<g transform="translate(584 25) scale(1.05)" color="#1D4ED8">
+          <defs>
+            <pattern id="jj-grid" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="currentColor" opacity=".15"/></pattern>
+          </defs>
+          <rect x="18" y="18" width="284" height="264" fill="url(#jj-grid)"/>
+          <path d="M45 231 160 165 275 231 160 297Z" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-dasharray="3 5"/>
+          <path d="M160 272 62 215 160 158 258 215Z" fill="currentColor" opacity=".08"/>
+          <g class="jj-layer jj-base">
+            <path d="M160 100 258 157 160 214 62 157Z" fill="#6590F7"/>
+            <path d="M62 157 160 214 160 250 62 193Z" fill="#1D4ED8"/>
+            <path d="M160 214 258 157 258 193 160 250Z" fill="#163795"/>
+            <path d="M111 185.5v36 M209 185.5v36" stroke="#FAF9F6" stroke-opacity=".27" stroke-width="1.5"/>
+            <path d="M62 157 160 214 258 157" fill="none" stroke="#FAF9F6" stroke-opacity=".55" stroke-width="1.5"/>
+          </g>
+          <g class="jj-layer jj-middle">
+            <path d="M160 63 258 120 160 177 62 120Z" fill="#6590F7"/>
+            <path d="M62 120 160 177 160 213 62 156Z" fill="#1D4ED8"/>
+            <path d="M160 177 258 120 258 156 160 213Z" fill="#163795"/>
+            <path d="M111 148.5v36 M209 148.5v36" stroke="#FAF9F6" stroke-opacity=".27" stroke-width="1.5"/>
+            <path d="M62 120 160 177 258 120" fill="none" stroke="#FAF9F6" stroke-opacity=".55" stroke-width="1.5"/>
+          </g>
+          <g class="jj-layer jj-top">
+            <path d="M160 26 258 83 160 140 62 83Z" fill="#6791F5"/>
+            <path d="M62 83 160 140 160 176 62 119Z" fill="#1D4ED8"/>
+            <path d="M160 140 258 83 258 119 160 176Z" fill="#163795"/>
+            <path d="M62 83 111 54.5 160 83 111 111.5Z" fill="#7398F6"/>
+            <path d="M160 26 209 54.5 160 83 111 54.5Z" fill="#FACC15"/>
+            <path d="M209 54.5 258 83 209 111.5 160 83Z" fill="#5880F0"/>
+            <path d="M111 111.5 160 83 209 111.5 160 140Z" fill="#7298F6"/>
+            <path d="M111 111.5v36 M209 111.5v36 M62 83 160 140 258 83 M111 54.5 209 111.5 M209 54.5 111 111.5" fill="none" stroke="#FAF9F6" stroke-opacity=".55" stroke-width="1.5"/>
+            <g transform="translate(160 54)"><path d="M-13 -7 V0 A13 7.5 0 0 0 13 0 V-7Z" fill="#D8A40C"/><ellipse cy="-7" rx="13" ry="7.5" fill="#FFE475"/></g>
+            <g transform="translate(111 83)"><path d="M-13 -7 V0 A13 7.5 0 0 0 13 0 V-7Z" fill="#3765DB"/><ellipse cy="-7" rx="13" ry="7.5" fill="#9BB7FC"/></g>
+            <g transform="translate(209 83)"><path d="M-13 -7 V0 A13 7.5 0 0 0 13 0 V-7Z" fill="#3765DB"/><ellipse cy="-7" rx="13" ry="7.5" fill="#8DABFB"/></g>
+            <g transform="translate(160 112)"><path d="M-13 -7 V0 A13 7.5 0 0 0 13 0 V-7Z" fill="#3765DB"/><ellipse cy="-7" rx="13" ry="7.5" fill="#9BB7FC"/></g>
+          </g>
+          <path d="M35 25h16 M43 17v16 M269 267h16 M277 259v16" stroke="currentColor" stroke-width="1.5" opacity=".45"/>
+        </g>
+<g transform="translate(59 290)"><rect width="40" height="7" fill="#1D4ED8"/><rect x="46" width="12" height="7" fill="#FACC15"/></g>
+</svg>
