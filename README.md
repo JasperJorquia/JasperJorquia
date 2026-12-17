@@ -1,4 +1,4 @@
-<img src="./assets/hero-orbit.jpg" alt="Welcome to Jasper’s GitHub — a cobalt blue block-built astronaut floats above the Earth." width="1600">
+<img src="./assets/hero-original.jpg" alt="Welcome to Jasper’s GitHub — the original blue astronaut image above Earth." width="1440">
 
 **Hi, I'm Jasper Jorquia.** I'm exploring web applications, interfaces and connected systems, and how they fit together.
 
