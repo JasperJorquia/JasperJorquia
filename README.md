@@ -12,41 +12,22 @@
   <img src="https://streak-stats.demolab.com?user=JasperJorquia&amp;background=FAF9F6&amp;border=D8DCE3&amp;stroke=D8DCE3&amp;ring=1D4ED8&amp;fire=1D4ED8&amp;currStreakNum=18181B&amp;sideNums=18181B&amp;currStreakLabel=1D4ED8&amp;sideLabels=1D4ED8&amp;dates=59616D&amp;border_radius=0&amp;card_width=495&amp;disable_animations=true" width="495" alt="Jasper Jorquia's total contributions, current streak and longest streak.">
 </picture>
 
-## Selected work
-
-<table>
-  <tr>
-    <td width="128" valign="middle">
-      <img src="./assets/circlo.png" width="120" alt="Diagram of four community members connected through a shared item.">
-    </td>
-    <td valign="middle">
-      <strong><a href="https://github.com/JasperJorquia/Circlo-Community-Project">Circlo ↗</a></strong><br>
-      Neighborhood item sharing and disaster-related donations.<br>
-      <em>PHP · MySQL · JavaScript</em>
-    </td>
-  </tr>
-  <tr>
-    <td width="128" valign="middle">
-      <img src="./assets/switchsync.png" width="120" alt="Network topology illustration showing a controller connected to three devices.">
-    </td>
-    <td valign="middle">
-      <strong><a href="https://github.com/JasperJorquia/Automated-Networking-Project">SwitchSync ↗</a></strong><br>
-      Network device management, configuration operations and backups.<br>
-      <em>Python · Flask · Netmiko</em>
-    </td>
-  </tr>
-</table>
-
-- **[BookEase](https://github.com/JasperJorquia/BookEase---IPT)** — Appointment booking for local banks and service offices.
-- **[Lim Portfolio](https://github.com/JasperJorquia/Lim-portfolio-v0)** — Personal portfolio built with Next.js.
-
-[Explore all repositories →](https://github.com/JasperJorquia?tab=repositories)
-
 ## Building blocks
 
-- **Interfaces:** HTML, CSS, JavaScript, Next.js
-- **Applications:** PHP, MySQL, Python, Flask
-- **Networks:** Netmiko, SSH
+<p>
+  <strong>Interfaces</strong><br>
+  <img src="./assets/skills/html5.svg" width="40" height="40" alt="">&nbsp;HTML&emsp; <img src="./assets/skills/css3.svg" width="40" height="40" alt="">&nbsp;CSS&emsp; <img src="./assets/skills/javascript.svg" width="40" height="40" alt="">&nbsp;JavaScript&emsp; <img src="./assets/skills/nextjs.svg" width="40" height="40" alt="">&nbsp;Next.js
+</p>
+
+<p>
+  <strong>Applications</strong><br>
+  <img src="./assets/skills/php.svg" width="40" height="40" alt="">&nbsp;PHP&emsp; <img src="./assets/skills/mysql.svg" width="40" height="40" alt="">&nbsp;MySQL&emsp; <img src="./assets/skills/python.svg" width="40" height="40" alt="">&nbsp;Python&emsp; <img src="./assets/skills/flask.svg" width="40" height="40" alt="">&nbsp;Flask
+</p>
+
+<p>
+  <strong>Networks</strong><br>
+  <img src="./assets/skills/netmiko.svg" width="40" height="40" alt="">&nbsp;Netmiko&emsp; <img src="./assets/skills/ssh.svg" width="40" height="40" alt="">&nbsp;SSH
+</p>
 
 ## Connect
 
