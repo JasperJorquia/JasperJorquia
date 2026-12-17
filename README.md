@@ -31,7 +31,9 @@
 
 ## Connect
 
-[Email: limjasper595@gmail.com](mailto:limjasper595@gmail.com)
+<p>
+  <a href="mailto:limjasper595@gmail.com"><img src="./assets/connect/email.svg" width="40" height="40" align="middle" alt="Email icon">&nbsp;limjasper595@gmail.com</a>
+</p>
 
 ---
 
