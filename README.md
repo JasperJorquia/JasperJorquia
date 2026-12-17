@@ -1,11 +1,16 @@
+**Hi, I'm Jasper Jorquia.** I'm exploring web applications, interfaces and connected systems, and how they fit together.
+
+## GitHub activity
+
 <picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/hero-dark.gif">
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="./assets/hero-light.gif">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
-  <img alt="Jasper Jorquia — a cobalt Builder Cube assembled from three layers with a yellow top piece." src="./assets/hero-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=JasperJorquia&amp;show_icons=true&amp;hide_rank=true&amp;hide_title=true&amp;card_width=495&amp;bg_color=141C2B&amp;text_color=F0F3F7&amp;icon_color=9EB9FF&amp;title_color=9EB9FF&amp;border_color=354052&amp;border_radius=0&amp;disable_animations=true">
+  <img src="https://github-readme-stats.vercel.app/api?username=JasperJorquia&amp;show_icons=true&amp;hide_rank=true&amp;hide_title=true&amp;card_width=495&amp;bg_color=FAF9F6&amp;text_color=18181B&amp;icon_color=1D4ED8&amp;title_color=1D4ED8&amp;border_color=D8DCE3&amp;border_radius=0&amp;disable_animations=true" width="495" alt="Jasper Jorquia's public GitHub statistics: stars, commits, pull requests, issues and repositories contributed to.">
 </picture>
 
-**Hi, I'm Jasper Jorquia.** I'm exploring web applications, interfaces and connected systems, and how they fit together.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=JasperJorquia&amp;background=141C2B&amp;border=354052&amp;stroke=354052&amp;ring=9EB9FF&amp;fire=9EB9FF&amp;currStreakNum=F0F3F7&amp;sideNums=F0F3F7&amp;currStreakLabel=9EB9FF&amp;sideLabels=9EB9FF&amp;dates=AEBACC&amp;border_radius=0&amp;card_width=495&amp;disable_animations=true">
+  <img src="https://streak-stats.demolab.com?user=JasperJorquia&amp;background=FAF9F6&amp;border=D8DCE3&amp;stroke=D8DCE3&amp;ring=1D4ED8&amp;fire=1D4ED8&amp;currStreakNum=18181B&amp;sideNums=18181B&amp;currStreakLabel=1D4ED8&amp;sideLabels=1D4ED8&amp;dates=59616D&amp;border_radius=0&amp;card_width=495&amp;disable_animations=true" width="495" alt="Jasper Jorquia's total contributions, current streak and longest streak.">
+</picture>
 
 ## Selected work
 
@@ -42,6 +47,10 @@
 - **Interfaces:** HTML, CSS, JavaScript, Next.js
 - **Applications:** PHP, MySQL, Python, Flask
 - **Networks:** Netmiko, SSH
+
+## Connect
+
+[Email: limjasper595@gmail.com](mailto:limjasper595@gmail.com)
 
 ---
 
