@@ -29,6 +29,21 @@
   <img src="./assets/skills/netmiko.svg" width="40" height="40" align="middle" alt="Netmiko icon">&nbsp;Netmiko&emsp; <img src="./assets/skills/ssh.svg" width="40" height="40" align="middle" alt="SSH icon">&nbsp;SSH
 </p>
 
+<p>
+  <strong>IDE</strong><br>
+  <img src="./assets/skills/vscode.svg" width="40" height="40" align="middle" alt="VS Code icon">&nbsp;VS Code
+</p>
+
+<p>
+  <strong>AI assistants</strong><br>
+  <img src="./assets/skills/claude.svg" width="40" height="40" align="middle" alt="Claude icon">&nbsp;Claude&emsp; <img src="./assets/skills/codex.svg" width="40" height="40" align="middle" alt="Codex icon">&nbsp;Codex&emsp; <img src="./assets/skills/gemini.svg" width="40" height="40" align="middle" alt="Gemini icon">&nbsp;Gemini
+</p>
+
+<p>
+  <strong>Version control &amp; collaboration</strong><br>
+  <img src="./assets/skills/git.svg" width="40" height="40" align="middle" alt="Git icon">&nbsp;Git&emsp; <img src="./assets/skills/github.svg" width="40" height="40" align="middle" alt="GitHub icon">&nbsp;GitHub
+</p>
+
 ## Connect
 
 <p>
