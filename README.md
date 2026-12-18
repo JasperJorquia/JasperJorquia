@@ -20,29 +20,10 @@
 
 ## Building blocks
 
-<p>
-  <strong>Interfaces</strong><br>
-  <img src="./assets/skills/html5.svg" width="40" height="40" align="middle" alt="HTML icon">&nbsp;HTML&emsp; <img src="./assets/skills/css3.svg" width="40" height="40" align="middle" alt="CSS icon">&nbsp;CSS&emsp; <img src="./assets/skills/javascript.svg" width="40" height="40" align="middle" alt="JavaScript icon">&nbsp;JavaScript&emsp; <img src="./assets/skills/nextjs.svg" width="40" height="40" align="middle" alt="Next.js icon">&nbsp;Next.js
-</p>
-
-<p>
-  <strong>Applications</strong><br>
-  <img src="./assets/skills/php.svg" width="40" height="40" align="middle" alt="PHP icon">&nbsp;PHP&emsp; <img src="./assets/skills/mysql.svg" width="40" height="40" align="middle" alt="MySQL icon">&nbsp;MySQL&emsp; <img src="./assets/skills/python.svg" width="40" height="40" align="middle" alt="Python icon">&nbsp;Python&emsp; <img src="./assets/skills/flask.svg" width="40" height="40" align="middle" alt="Flask icon">&nbsp;Flask
-</p>
-
-<p>
-  <strong>IDE</strong><br>
-  <img src="./assets/skills/vscode.svg" width="40" height="40" align="middle" alt="VS Code icon">&nbsp;VS Code
-</p>
-
-<p>
-  <strong>AI assistants</strong><br>
-  <img src="./assets/skills/claude.svg" width="40" height="40" align="middle" alt="Claude icon">&nbsp;Claude&emsp; <img src="./assets/skills/codex.svg" width="40" height="40" align="middle" alt="Codex icon">&nbsp;Codex&emsp; <img src="./assets/skills/gemini.svg" width="40" height="40" align="middle" alt="Gemini icon">&nbsp;Gemini
-</p>
-
-<p>
-  <strong>Version control &amp; collaboration</strong><br>
-  <img src="./assets/skills/git.svg" width="40" height="40" align="middle" alt="Git icon">&nbsp;Git&emsp; <img src="./assets/skills/github.svg" width="40" height="40" align="middle" alt="GitHub icon">&nbsp;GitHub
+<p align="center">
+  <img src="./assets/skills/html5.svg" width="22" height="22" align="middle" alt="HTML icon">&nbsp;HTML&emsp; <img src="./assets/skills/css3.svg" width="22" height="22" align="middle" alt="CSS icon">&nbsp;CSS&emsp; <img src="./assets/skills/javascript.svg" width="22" height="22" align="middle" alt="JavaScript icon">&nbsp;JavaScript&emsp; <img src="./assets/skills/nextjs.svg" width="22" height="22" align="middle" alt="Next.js icon">&nbsp;Next.js<br>
+  <img src="./assets/skills/php.svg" width="22" height="22" align="middle" alt="PHP icon">&nbsp;PHP&emsp; <img src="./assets/skills/mysql.svg" width="22" height="22" align="middle" alt="MySQL icon">&nbsp;MySQL&emsp; <img src="./assets/skills/python.svg" width="22" height="22" align="middle" alt="Python icon">&nbsp;Python&emsp; <img src="./assets/skills/flask.svg" width="22" height="22" align="middle" alt="Flask icon">&nbsp;Flask<br>
+  <img src="./assets/skills/vscode.svg" width="22" height="22" align="middle" alt="VS Code icon">&nbsp;VS Code&emsp; <img src="./assets/skills/claude.svg" width="22" height="22" align="middle" alt="Claude icon">&nbsp;Claude&emsp; <img src="./assets/skills/codex.svg" width="22" height="22" align="middle" alt="Codex icon">&nbsp;Codex&emsp; <img src="./assets/skills/gemini.svg" width="22" height="22" align="middle" alt="Gemini icon">&nbsp;Gemini&emsp; <img src="./assets/skills/git.svg" width="22" height="22" align="middle" alt="Git icon">&nbsp;Git&emsp; <img src="./assets/skills/github.svg" width="22" height="22" align="middle" alt="GitHub icon">&nbsp;GitHub
 </p>
 
 ## Connect
