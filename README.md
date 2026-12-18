@@ -50,7 +50,3 @@
 <p>
   <a href="mailto:limjasper595@gmail.com"><img src="./assets/connect/gmail.svg" width="40" height="40" align="middle" alt="Gmail logo">&nbsp;limjasper595@gmail.com</a>
 </p>
-
----
-
-<img src="./assets/logo.png" width="24" alt="Builder Cube mark"> [**JasperJorquia**](https://github.com/JasperJorquia)
