@@ -1,6 +1,6 @@
 <img src="./assets/hero-framed.jpg" alt="Welcome to Jasper’s GitHub — the original blue astronaut image above Earth." width="1444">
 
-**Hi, I'm Jasper Jorquia.** I'm exploring web applications, interfaces and connected systems, and how they fit together.
+**Hi, I'm Jasper Jorquia.** I learn by building — from clean, usable web interfaces to the applications and connected systems behind them.
 
 ## Building blocks
 
@@ -14,7 +14,7 @@
 ## Connect
 
 <p align="center">
-  <a href="mailto:limjasper595@gmail.com"><img src="./assets/connect/gmail.svg" width="40" height="40" align="middle" alt="Gmail logo">&nbsp;limjasper595@gmail.com</a>
+  <a href="mailto:limjasper595@gmail.com"><img src="./assets/connect/gmail.svg" width="22" height="22" align="middle" alt="Gmail logo">&nbsp;limjasper595@gmail.com</a>
 </p>
 
 ## GitHub activity
