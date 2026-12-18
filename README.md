@@ -11,12 +11,6 @@
   <img src="./assets/skills/claude.svg" width="22" height="22" align="middle" alt="Claude icon">&nbsp;<strong>Claude</strong>&emsp; <img src="./assets/skills/codex.svg" width="22" height="22" align="middle" alt="Codex icon">&nbsp;<strong>Codex</strong>&emsp; <img src="./assets/skills/gemini.svg" width="22" height="22" align="middle" alt="Gemini icon">&nbsp;<strong>Gemini</strong>
 </p>
 
-## Connect
-
-<p align="center">
-  <a href="mailto:limjasper595@gmail.com"><img src="./assets/connect/gmail.svg" width="22" height="22" align="middle" alt="Gmail logo">&nbsp;limjasper595@gmail.com</a>
-</p>
-
 ## GitHub activity
 
 <p align="center">
