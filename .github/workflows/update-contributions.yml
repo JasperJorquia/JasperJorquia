@@ -1,0 +1,45 @@
+name: Update contribution blocks
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/update-contributions.yml
+      - scripts/render_contributions.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-blocks
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Install renderer dependency
+        run: |
+          python3 -m venv "$RUNNER_TEMP/contrib-venv"
+          "$RUNNER_TEMP/contrib-venv/bin/python" -m pip install --disable-pip-version-check --no-deps Pillow==13.0.0
+      - name: Render public contribution calendar
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: '"$RUNNER_TEMP/contrib-venv/bin/python" scripts/render_contributions.py --user JasperJorquia --output assets/contributions'
+      - name: Publish updated images if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contributions/blocks-dark.gif assets/contributions/blocks-dark.png assets/contributions/blocks-light.gif assets/contributions/blocks-light.png
+          if git diff --cached --quiet; then
+            echo "Contribution images unchanged"
+            exit 0
+          fi
+          git commit -m "Refresh public contribution blocks"
+          git push origin HEAD:main
