@@ -1,6 +1,8 @@
-<img src="./assets/hero-framed.jpg" alt="Welcome to Jasper’s GitHub — the original blue astronaut image above Earth." width="1444">
+<p align="center">
+  <img src="./assets/pixel-coding.gif" alt="Pixel coding animation by Desiree" width="240">
+</p>
 
-## Building blocks
+<h2 align="center">Building blocks</h2>
 
 <p align="center">
   <img src="./assets/skills/html5.svg" width="24" height="24" align="middle" alt="HTML icon">&nbsp;<strong>HTML</strong>&emsp; <img src="./assets/skills/css3.svg" width="24" height="24" align="middle" alt="CSS icon">&nbsp;<strong>CSS</strong>&emsp; <img src="./assets/skills/javascript.svg" width="24" height="24" align="middle" alt="JavaScript icon">&nbsp;<strong>JavaScript</strong>&emsp; <img src="./assets/skills/nextjs.svg" width="24" height="24" align="middle" alt="Next.js icon">&nbsp;<strong>Next.js</strong><br>
@@ -9,7 +11,7 @@
   <img src="./assets/skills/claude.svg" width="24" height="24" align="middle" alt="Claude icon">&nbsp;<strong>Claude</strong>&emsp; <img src="./assets/skills/codex.svg" width="24" height="24" align="middle" alt="Codex icon">&nbsp;<strong>Codex</strong>&emsp; <img src="./assets/skills/gemini.svg" width="24" height="24" align="middle" alt="Gemini icon">&nbsp;<strong>Gemini</strong>
 </p>
 
-## GitHub activity
+<h2 align="center">GitHub activity</h2>
 
 <p align="center">
 <picture>
