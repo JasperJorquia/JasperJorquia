@@ -1,7 +1,5 @@
 <img src="./assets/hero-framed.jpg" alt="Welcome to Jasper’s GitHub — the original blue astronaut image above Earth." width="1444">
 
-**Hi, I'm Jasper Jorquia.** I learn by building — from clean, usable web interfaces to the applications and connected systems behind them.
-
 ## Building blocks
 
 <p align="center">
