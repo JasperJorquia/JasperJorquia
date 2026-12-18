@@ -18,13 +18,6 @@
   <img src="https://streak-stats.demolab.com?user=JasperJorquia&amp;background=FAF9F6&amp;border=D8DCE3&amp;stroke=D8DCE3&amp;ring=1D4ED8&amp;fire=1D4ED8&amp;currStreakNum=18181B&amp;sideNums=18181B&amp;currStreakLabel=1D4ED8&amp;sideLabels=1D4ED8&amp;dates=59616D&amp;border_radius=0&amp;card_width=495&amp;disable_animations=true" width="495" alt="Jasper Jorquia's total contributions, current streak and longest streak.">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/contributions/blocks-dark.gif">
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="./assets/contributions/blocks-light.gif">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/blocks-dark.png">
-  <img src="./assets/contributions/blocks-light.png" alt="Jasper Jorquia's public GitHub activity over the last 12 calendar weeks, animated as building blocks when motion is enabled." width="1060">
-</picture>
-
 ## Building blocks
 
 <p>
