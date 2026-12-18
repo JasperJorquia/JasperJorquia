@@ -31,11 +31,6 @@
 </p>
 
 <p>
-  <strong>Networks</strong><br>
-  <img src="./assets/skills/netmiko.svg" width="40" height="40" align="middle" alt="Netmiko icon">&nbsp;Netmiko&emsp; <img src="./assets/skills/ssh.svg" width="40" height="40" align="middle" alt="SSH icon">&nbsp;SSH
-</p>
-
-<p>
   <strong>IDE</strong><br>
   <img src="./assets/skills/vscode.svg" width="40" height="40" align="middle" alt="VS Code icon">&nbsp;VS Code
 </p>
