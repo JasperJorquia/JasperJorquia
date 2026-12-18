@@ -2,6 +2,21 @@
 
 **Hi, I'm Jasper Jorquia.** I'm exploring web applications, interfaces and connected systems, and how they fit together.
 
+## Building blocks
+
+<p align="center">
+  <img src="./assets/skills/html5.svg" width="22" height="22" align="middle" alt="HTML icon">&nbsp;<strong>HTML</strong>&emsp; <img src="./assets/skills/css3.svg" width="22" height="22" align="middle" alt="CSS icon">&nbsp;<strong>CSS</strong>&emsp; <img src="./assets/skills/javascript.svg" width="22" height="22" align="middle" alt="JavaScript icon">&nbsp;<strong>JavaScript</strong>&emsp; <img src="./assets/skills/nextjs.svg" width="22" height="22" align="middle" alt="Next.js icon">&nbsp;<strong>Next.js</strong><br>
+  <img src="./assets/skills/php.svg" width="22" height="22" align="middle" alt="PHP icon">&nbsp;<strong>PHP</strong>&emsp; <img src="./assets/skills/mysql.svg" width="22" height="22" align="middle" alt="MySQL icon">&nbsp;<strong>MySQL</strong>&emsp; <img src="./assets/skills/python.svg" width="22" height="22" align="middle" alt="Python icon">&nbsp;<strong>Python</strong>&emsp; <img src="./assets/skills/flask.svg" width="22" height="22" align="middle" alt="Flask icon">&nbsp;<strong>Flask</strong><br>
+  <img src="./assets/skills/vscode.svg" width="22" height="22" align="middle" alt="VS Code icon">&nbsp;<strong>VS&nbsp;Code</strong>&emsp; <img src="./assets/skills/git.svg" width="22" height="22" align="middle" alt="Git icon">&nbsp;<strong>Git</strong>&emsp; <img src="./assets/skills/github.svg" width="22" height="22" align="middle" alt="GitHub icon">&nbsp;<strong>GitHub</strong><br>
+  <img src="./assets/skills/claude.svg" width="22" height="22" align="middle" alt="Claude icon">&nbsp;<strong>Claude</strong>&emsp; <img src="./assets/skills/codex.svg" width="22" height="22" align="middle" alt="Codex icon">&nbsp;<strong>Codex</strong>&emsp; <img src="./assets/skills/gemini.svg" width="22" height="22" align="middle" alt="Gemini icon">&nbsp;<strong>Gemini</strong>
+</p>
+
+## Connect
+
+<p>
+  <a href="mailto:limjasper595@gmail.com"><img src="./assets/connect/gmail.svg" width="40" height="40" align="middle" alt="Gmail logo">&nbsp;limjasper595@gmail.com</a>
+</p>
+
 ## GitHub activity
 
 <picture>
@@ -17,17 +32,3 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=JasperJorquia&amp;background=141C2B&amp;border=354052&amp;stroke=354052&amp;ring=9EB9FF&amp;fire=9EB9FF&amp;currStreakNum=F0F3F7&amp;sideNums=F0F3F7&amp;currStreakLabel=9EB9FF&amp;sideLabels=9EB9FF&amp;dates=AEBACC&amp;border_radius=0&amp;card_width=495&amp;disable_animations=true">
   <img src="https://streak-stats.demolab.com?user=JasperJorquia&amp;background=FAF9F6&amp;border=D8DCE3&amp;stroke=D8DCE3&amp;ring=1D4ED8&amp;fire=1D4ED8&amp;currStreakNum=18181B&amp;sideNums=18181B&amp;currStreakLabel=1D4ED8&amp;sideLabels=1D4ED8&amp;dates=59616D&amp;border_radius=0&amp;card_width=495&amp;disable_animations=true" width="495" alt="Jasper Jorquia's total contributions, current streak and longest streak.">
 </picture>
-
-## Building blocks
-
-<p align="center">
-  <img src="./assets/skills/html5.svg" width="22" height="22" align="middle" alt="HTML icon">&nbsp;HTML&emsp; <img src="./assets/skills/css3.svg" width="22" height="22" align="middle" alt="CSS icon">&nbsp;CSS&emsp; <img src="./assets/skills/javascript.svg" width="22" height="22" align="middle" alt="JavaScript icon">&nbsp;JavaScript&emsp; <img src="./assets/skills/nextjs.svg" width="22" height="22" align="middle" alt="Next.js icon">&nbsp;Next.js<br>
-  <img src="./assets/skills/php.svg" width="22" height="22" align="middle" alt="PHP icon">&nbsp;PHP&emsp; <img src="./assets/skills/mysql.svg" width="22" height="22" align="middle" alt="MySQL icon">&nbsp;MySQL&emsp; <img src="./assets/skills/python.svg" width="22" height="22" align="middle" alt="Python icon">&nbsp;Python&emsp; <img src="./assets/skills/flask.svg" width="22" height="22" align="middle" alt="Flask icon">&nbsp;Flask<br>
-  <img src="./assets/skills/vscode.svg" width="22" height="22" align="middle" alt="VS Code icon">&nbsp;VS Code&emsp; <img src="./assets/skills/claude.svg" width="22" height="22" align="middle" alt="Claude icon">&nbsp;Claude&emsp; <img src="./assets/skills/codex.svg" width="22" height="22" align="middle" alt="Codex icon">&nbsp;Codex&emsp; <img src="./assets/skills/gemini.svg" width="22" height="22" align="middle" alt="Gemini icon">&nbsp;Gemini&emsp; <img src="./assets/skills/git.svg" width="22" height="22" align="middle" alt="Git icon">&nbsp;Git&emsp; <img src="./assets/skills/github.svg" width="22" height="22" align="middle" alt="GitHub icon">&nbsp;GitHub
-</p>
-
-## Connect
-
-<p>
-  <a href="mailto:limjasper595@gmail.com"><img src="./assets/connect/gmail.svg" width="40" height="40" align="middle" alt="Gmail logo">&nbsp;limjasper595@gmail.com</a>
-</p>
